@@ -1,7 +1,7 @@
 # Dhanrajsinh
 
-👋 Hey, I'm Anup
-I am a 20-year-old AI Enthusiast exploring the world of Tech, AI, and everything in between.
+👋 Hey, I'm Dhanrajsinh 
+I am a 19-year-old AI Enthusiast exploring the world of Tech, AI, and everything in between.
 Right now, I’m focused on learning by building projects, experimenting with ideas, and improving step by step.
 
 🚀 What I’m Working On
